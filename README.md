@@ -1,16 +1,26 @@
-## Hi there 👋
+# Ilya V. Baimler
 
-<!--
-**baimleriv/baimleriv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher working at the intersection of **experimental science, AI systems, and scientific software**.
 
-Here are some ideas to get you started:
+My current work explores how neural and modular AI systems can become more adaptive, interpretable, and experimentally testable.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research interests
+
+* **Experimental AI architectures** — modular computation, routing, planning, memory, and adaptive control
+* **Neural dynamics** — continuous-time and hybrid neural architectures
+* **Adaptive / plastic AI systems** — reversible adaptation, memory, and lifetime intervention strategies
+* **LLM research infrastructure** — reproducible model/runtime qualification and controlled adaptation experiments
+* **AI for Science** — scientific ML, research automation, and reproducible experimental software
+* **Scientific computing** — data analysis, simulation, instrumentation, and research tooling
+
+## Technical focus
+
+`Python` · `PyTorch` · scientific computing · numerical simulation · ML evaluation · reproducible experiments · `pytest` · `Pydantic` · `SQLite` · `Git` · GitHub Actions
+
+## Current work
+
+Most active research repositories are currently **private and prerelease** while their architectures, experimental protocols, and qualification gates are still evolving.
+
+---
+
+*Current focus: reproducible experimental systems for modular, adaptive, and scientifically testable AI.*
