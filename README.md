@@ -1,17 +1,17 @@
 # Ilya V. Baimler
 
-Researcher working at the intersection of **experimental science, AI systems, and scientific software**.
+Researcher working at the intersection of **experimental nanoscience, AI systems, and scientific software**.
 
-My current work explores how neural and modular AI systems can become more adaptive, interpretable, and experimentally testable.
+My current work explores how modular and adaptive AI systems can become more auditable, resource-aware, and experimentally testable.
 
 ## Research interests
 
-* **Experimental AI architectures** — modular computation, routing, planning, memory, and adaptive control
-* **Neural dynamics** — continuous-time and hybrid neural architectures
-* **Adaptive / plastic AI systems** — reversible adaptation, memory, and lifetime intervention strategies
-* **LLM research infrastructure** — reproducible model/runtime qualification and controlled adaptation experiments
-* **AI for Science** — scientific ML, research automation, and reproducible experimental software
-* **Scientific computing** — data analysis, simulation, instrumentation, and research tooling
+- **Experimental AI architectures** — modular computation, routing, planning, memory, and adaptive control
+- **Neural dynamics** — continuous-time, recurrent, state-space, and hybrid neural architectures
+- **Adaptive and plastic AI systems** — reversible adaptation, memory, long-horizon intervention value, and rollback
+- **LLM research infrastructure** — reproducible model/runtime qualification and controlled adaptation experiments
+- **AI for Science** — evidence-grounded scientific assistants, provenance-aware analysis and reporting, and reproducible experimental software
+- **Experimental nanoscience and scientific computing** — nanomaterials, data analysis, simulation, instrumentation, and research tooling
 
 ## Technical focus
 
@@ -19,7 +19,7 @@ My current work explores how neural and modular AI systems can become more adapt
 
 ## Current work
 
-Most active research repositories are currently **private and prerelease** while their architectures, experimental protocols, and qualification gates are still evolving.
+Active repositories remain private during prerelease development. Public checkpoints will be shared when they form stable, reproducible, and self-contained research artifacts.
 
 ---
 
